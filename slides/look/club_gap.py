@@ -32,9 +32,9 @@ clubs = [  # (label, real share of "w", agent mean P(w))
     ("Konfederacja", 0.071, 0.138),
 ]
 
-W, H = 8.6, 3.2           # inches, the size it takes on the slide, so points are slide points
+W, H = 8.6, 3.3           # inches, the size it takes on the slide, so points are slide points
 fig = plt.figure(figsize=(W, H), dpi=300, facecolor="white")
-ax = fig.add_axes([0.205, 0.115, 0.775, 0.775])
+ax = fig.add_axes([0.226, 0.108, 0.754, 0.797])
 n = len(clubs)
 ax.set_xlim(0, 0.72)
 ax.set_ylim(n - 0.45, -1.15)
@@ -48,19 +48,19 @@ for x in [0, 0.2, 0.4, 0.6]:
     ax.plot([x, x], [-0.5, n - 0.5], color=RULE, lw=0.8, zorder=1, solid_capstyle="butt")
 
 for i, (name, real, agent) in enumerate(clubs):
-    ax.plot([real, agent], [i, i], color="#B5B5B5", lw=1.6, zorder=2, solid_capstyle="round")
-    ax.scatter([real], [i], s=95, color=INK, zorder=4, edgecolor="white", linewidth=1.6)
-    ax.scatter([agent], [i], s=95, color=PEN, zorder=5, edgecolor="white", linewidth=1.6)
-    ax.text(-0.022, i, name, ha="right", va="center", fontsize=15, color=INK)
+    ax.plot([real, agent], [i, i], color="#B5B5B5", lw=1.8, zorder=2, solid_capstyle="round")
+    ax.scatter([real], [i], s=135, color=INK, zorder=4, edgecolor="white", linewidth=1.6)
+    ax.scatter([agent], [i], s=135, color=PEN, zorder=5, edgecolor="white", linewidth=1.6)
+    ax.text(-0.022, i, name, ha="right", va="center", fontsize=17, color=INK)
 
 # the two ends of each range, and which dot is which
 top, bot = clubs[0], clubs[-1]
-ax.text(top[1] + 0.017, 0, f"{round(top[1]*100)}%", ha="left", va="center", fontsize=15, color=INK)
-ax.text(top[2] - 0.017, 0, f"{round(top[2]*100)}%", ha="right", va="center", fontsize=15, color=PEN)
-ax.text(bot[1] - 0.017, n - 1, f"{round(bot[1]*100)}%", ha="right", va="center", fontsize=15, color=INK)
-ax.text(bot[2] + 0.017, n - 1, f"{round(bot[2]*100)}%", ha="left", va="center", fontsize=15, color=PEN)
-ax.text(top[1], -0.78, "real MPs", ha="center", va="center", fontsize=15, color=INK, fontweight="bold")
-ax.text(top[2], -0.78, "agent", ha="center", va="center", fontsize=15, color=PEN, fontweight="bold")
+ax.text(top[1] + 0.019, 0, f"{round(top[1]*100)}%", ha="left", va="center", fontsize=17, color=INK)
+ax.text(top[2] - 0.019, 0, f"{round(top[2]*100)}%", ha="right", va="center", fontsize=17, color=PEN)
+ax.text(bot[1] - 0.019, n - 1, f"{round(bot[1]*100)}%", ha="right", va="center", fontsize=17, color=INK)
+ax.text(bot[2] + 0.019, n - 1, f"{round(bot[2]*100)}%", ha="left", va="center", fontsize=17, color=PEN)
+ax.text(top[1], -0.78, "real MPs", ha="center", va="center", fontsize=17, color=INK, fontweight="bold")
+ax.text(top[2], -0.78, "agent", ha="center", va="center", fontsize=17, color=PEN, fontweight="bold")
 
 fig.savefig(out, dpi=300, facecolor="white")
 json.dump({"annotations": ["real MPs", "agent"],
