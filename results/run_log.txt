@@ -11,3 +11,15 @@
 19:56:18   batch 90: 828604 prompt + 160614 new tokens in 314s (511 new tok/s)
 19:56:45   batch 70: 133329 prompt + 8383 new tokens in 27s (305 new tok/s)
 19:56:45 slot 3 Dr. Alice Weidel: 70 debates + 20 prepared
+20:00:28   batch 90: 965613 prompt + 80111 new tokens in 223s (360 new tok/s)
+20:00:47   batch 70: 68117 prompt + 7993 new tokens in 19s (427 new tok/s)
+20:00:47 slot 4 Christian Lindner: 70 debates + 20 prepared
+20:05:45   batch 90: 838665 prompt + 143188 new tokens in 298s (481 new tok/s)
+20:06:11   batch 70: 118331 prompt + 8629 new tokens in 26s (331 new tok/s)
+20:06:11 slot 5 Amira Mohamed Ali: 70 debates + 20 prepared
+20:11:33   batch 90: 773785 prompt + 157492 new tokens in 322s (489 new tok/s)
+20:12:00   batch 70: 130125 prompt + 8213 new tokens in 27s (307 new tok/s)
+20:12:00 slot 6 Dr. Rolf Mützenich: 70 debates + 20 prepared
+20:17:34   batch 90: 909175 prompt + 145737 new tokens in 334s (436 new tok/s)
+20:18:01   batch 70: 120123 prompt + 8632 new tokens in 27s (320 new tok/s)
+20:18:01 slot 7 Alexander Dobrindt: 70 debates + 20 prepared
