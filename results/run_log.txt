@@ -50,3 +50,21 @@
 20:57:40   batch 90: 877314 prompt + 74898 new tokens in 181s (414 new tok/s)
 20:57:59   batch 70: 63678 prompt + 8008 new tokens in 18s (444 new tok/s)
 20:57:59 slot 16 Dr. Johann David Wadephul: 70 debates + 20 prepared
+21:02:11   batch 90: 871998 prompt + 111112 new tokens in 253s (440 new tok/s)
+21:02:34   batch 70: 92312 prompt + 8886 new tokens in 23s (392 new tok/s)
+21:02:34 slot 17 Rüdiger Lucassen: 70 debates + 20 prepared
+21:05:17   batch 90: 938222 prompt + 51438 new tokens in 163s (316 new tok/s)
+21:05:28   batch 70: 45499 prompt + 7748 new tokens in 11s (676 new tok/s)
+21:05:28 slot 18 Gabriela Heinrich: 70 debates + 20 prepared
+21:08:29   batch 90: 860191 prompt + 65613 new tokens in 180s (364 new tok/s)
+21:08:45   batch 70: 56252 prompt + 7725 new tokens in 16s (481 new tok/s)
+21:08:45 slot 19 Dirk Wiese: 70 debates + 20 prepared
+21:11:48   batch 90: 907781 prompt + 71808 new tokens in 183s (393 new tok/s)
+21:12:05   batch 70: 61283 prompt + 7887 new tokens in 17s (451 new tok/s)
+21:12:05 slot 20 Johannes Huber: 70 debates + 20 prepared
+21:14:30   batch 90: 788700 prompt + 46849 new tokens in 145s (324 new tok/s)
+21:14:40   batch 70: 41401 prompt + 7128 new tokens in 10s (693 new tok/s)
+21:14:40 slot 21 Sanae Abdi: 70 debates + 20 prepared
+21:17:24   batch 90: 871020 prompt + 55440 new tokens in 163s (339 new tok/s)
+21:17:36   batch 70: 48356 prompt + 7651 new tokens in 12s (640 new tok/s)
+21:17:36 slot 22 Dr. Matthias Miersch: 70 debates + 20 prepared
