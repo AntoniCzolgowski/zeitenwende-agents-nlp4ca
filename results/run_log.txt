@@ -33,3 +33,20 @@
 20:34:18   batch 70: 85222 prompt + 7973 new tokens in 21s (385 new tok/s)
 20:34:18 slot 10 Christian Dürr: 70 debates + 20 prepared
 20:39:32   batch 90: 929497 prompt + 136834 new tokens in 314s (436 new tok/s)
+20:39:57   batch 70: 113365 prompt + 8286 new tokens in 25s (337 new tok/s)
+20:39:57 slot 11 Saskia Esken: 70 debates + 20 prepared
+20:43:48   batch 90: 937041 prompt + 90489 new tokens in 231s (392 new tok/s)
+20:44:07   batch 70: 76444 prompt + 8013 new tokens in 20s (409 new tok/s)
+20:44:08 slot 12 Patricia Lips: 70 debates + 20 prepared
+20:47:38   batch 90: 877965 prompt + 82257 new tokens in 211s (390 new tok/s)
+20:47:57   batch 70: 69678 prompt + 8364 new tokens in 19s (437 new tok/s)
+20:47:58 slot 13 Britta Haßelmann: 70 debates + 20 prepared
+20:51:21   batch 90: 847654 prompt + 87709 new tokens in 203s (432 new tok/s)
+20:51:40   batch 70: 74797 prompt + 7803 new tokens in 19s (413 new tok/s)
+20:51:40 slot 14 Petr Bystron: 70 debates + 20 prepared
+20:54:25   batch 90: 885270 prompt + 62319 new tokens in 165s (377 new tok/s)
+20:54:39   batch 70: 54028 prompt + 7381 new tokens in 14s (526 new tok/s)
+20:54:40 slot 15 Dr. Dietmar Woidke: 70 debates + 20 prepared
+20:57:40   batch 90: 877314 prompt + 74898 new tokens in 181s (414 new tok/s)
+20:57:59   batch 70: 63678 prompt + 8008 new tokens in 18s (444 new tok/s)
+20:57:59 slot 16 Dr. Johann David Wadephul: 70 debates + 20 prepared
