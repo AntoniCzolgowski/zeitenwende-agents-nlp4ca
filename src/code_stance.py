@@ -22,9 +22,13 @@ if __name__ == '__main__':
     for line in open(RES / f'{args.tag}_speeches.jsonl', encoding='utf-8'):
         r = json.loads(line); units.append({k: r[k] for k in ('cond', 'run', 'slot', 'text')})
     seen = set()
-    if OUT.exists():
+    if OUT.exists():  # keep parsed lines, recode the ones whose answer could not be read
+        keep = []
         for line in open(OUT, encoding='utf-8'):
-            r = json.loads(line); seen.add((r['cond'], r['run'], r['slot']))
+            r = json.loads(line)
+            if r.get('parsed'):
+                seen.add((r['cond'], r['run'], r['slot'])); keep.append(line)
+        open(OUT, 'w', encoding='utf-8').writelines(keep)
     units = [u for u in units if (u['cond'], u['run'], u['slot']) not in seen]
     if args.limit: units = units[:args.limit]
     print('units to code:', len(units), flush=True)
@@ -45,7 +49,11 @@ if __name__ == '__main__':
         t = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip()
         m = re.search(r'\[.*\]', t, re.S)
         try: return json.loads(m.group(0)) if m else None
-        except Exception: return None
+        except Exception: pass
+        # tolerant reading: the quote often holds unescaped quotation marks (speakers citing a word), which breaks JSON
+        out = [{'theme': a.strip(), 'quote': b.strip()} for a, b in
+               re.findall(r'"theme"\s*:\s*"([^"]+)"\s*,\s*"quote"\s*:\s*"(.*?)"\s*\}', t, re.S)]
+        return out or None
     def norm(s): return re.sub(r'\W+', ' ', s.lower()).strip()
     B = 400
     for i in range(0, len(units), B):
@@ -62,7 +70,9 @@ if __name__ == '__main__':
                     if isinstance(x, dict) and x.get('theme') in NAMES:
                         x['quote_found'] = bool(x.get('quote')) and norm(str(x['quote'])) in nt
                         good.append(x)
-                f.write(json.dumps({'cond': u['cond'], 'run': u['run'], 'slot': u['slot'], 'stance': good,
-                                    'parsed': items is not None, 'coder': args.model}, ensure_ascii=False) + '\n')
+                rec = {'cond': u['cond'], 'run': u['run'], 'slot': u['slot'], 'stance': good,
+                       'parsed': items is not None, 'coder': args.model}
+                if items is None: rec['raw'] = o.outputs[0].text[:800]
+                f.write(json.dumps(rec, ensure_ascii=False) + '\n')
         print(f'coded {i + len(batch)}/{len(units)} in {time.time() - t:.0f}s', flush=True)
     print('STANCE DONE', flush=True)
