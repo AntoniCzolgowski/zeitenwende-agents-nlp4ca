@@ -1,0 +1,33 @@
+19:31:51 loaded google/gemma-4-31B-it fp8 140s
+19:31:51 already on disk: 0 speeches
+19:31:51 phase 1: B0 openings x1
+19:33:02   batch 1: 5696 prompt + 2548 new tokens in 71s (36 new tok/s)
+19:33:02 phase 1: B1 openings x1
+19:34:21   batch 1: 5807 prompt + 2894 new tokens in 78s (37 new tok/s)
+19:34:21 slot 1 Friedrich Merz: 6 debates + 1 prepared
+19:35:58   batch 7: 51903 prompt + 17035 new tokens in 97s (175 new tok/s)
+19:36:04   batch 6: 15701 prompt + 703 new tokens in 6s (121 new tok/s)
+19:36:04 slot 2 Annalena Baerbock: 6 debates + 1 prepared
+19:37:20   batch 7: 65946 prompt + 12727 new tokens in 76s (167 new tok/s)
+19:37:25   batch 6: 11638 prompt + 740 new tokens in 5s (138 new tok/s)
+19:37:25 slot 3 Dr. Alice Weidel: 6 debates + 1 prepared
+19:38:09   batch 7: 77819 prompt + 6217 new tokens in 43s (143 new tok/s)
+19:38:13   batch 6: 5808 prompt + 689 new tokens in 4s (162 new tok/s)
+19:38:13 free floor turn 1: 1 runs
+19:38:20   batch 1: 9841 prompt + 220 new tokens in 7s (30 new tok/s)
+19:38:20 free floor turn 2: 1 runs
+19:38:28   batch 1: 9943 prompt + 255 new tokens in 8s (33 new tok/s)
+19:38:28 free floor turn 3: 1 runs
+19:38:36   batch 1: 10339 prompt + 218 new tokens in 8s (29 new tok/s)
+19:38:41   batch 1: 4145 prompt + 196 new tokens in 6s (35 new tok/s)
+19:38:41 votes A: 3 ballots
+19:38:52   batch 3: 40485 prompt + 408 new tokens in 11s (38 new tok/s)
+19:38:57   batch 1: 2614 prompt + 159 new tokens in 4s (36 new tok/s)
+19:38:57 votes B0D: 3 ballots
+19:39:06   batch 3: 40425 prompt + 408 new tokens in 9s (43 new tok/s)
+19:39:11   batch 1: 2960 prompt + 187 new tokens in 5s (36 new tok/s)
+19:39:11 votes B1D: 3 ballots
+19:39:20   batch 3: 40708 prompt + 416 new tokens in 9s (46 new tok/s)
+19:39:20 votes F: 3 ballots
+19:39:25   batch 3: 41472 prompt + 393 new tokens in 5s (82 new tok/s)
+19:39:25 ALL GENERATION DONE 594s total
