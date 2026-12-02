@@ -1,0 +1,54 @@
+{
+ "model": "google/gemma-4-31B-it",
+ "ntok": 128,
+ "newest_21st_term_sitting": 113,
+ "after_dates": [
+  "27.11.2026",
+  "25.11.2026"
+ ],
+ "n": {
+  "DEBATE": 78,
+  "ERA": 150,
+  "AFTER": 150
+ },
+ "mink10": {
+  "mean": {
+   "DEBATE": -20.09692086521377,
+   "ERA": -20.598331508636473,
+   "AFTER": -20.656170593897503
+  },
+  "auc_debate_vs_after": 0.5878632478632478,
+  "auc_era_vs_after": 0.5109333333333334,
+  "auc_debate_vs_era": 0.5747008547008547
+ },
+ "mink20": {
+  "mean": {
+   "DEBATE": -17.49997383508926,
+   "ERA": -17.924952880859372,
+   "AFTER": -17.966560892486573
+  },
+  "auc_debate_vs_after": 0.5842735042735042,
+  "auc_era_vs_after": 0.5084,
+  "auc_debate_vs_era": 0.5716239316239317
+ },
+ "mink30": {
+  "mean": {
+   "DEBATE": -15.73531851417783,
+   "ERA": -16.153497453823427,
+   "AFTER": -16.18379725782495
+  },
+  "auc_debate_vs_after": 0.5792307692307692,
+  "auc_era_vs_after": 0.5037333333333334,
+  "auc_debate_vs_era": 0.5754700854700855
+ },
+ "mean_logprob": {
+  "mean": {
+   "DEBATE": -7.301653909382166,
+   "ERA": -7.574176271008782,
+   "AFTER": -7.616113327016807
+  },
+  "auc_debate_vs_after": 0.564017094017094,
+  "auc_era_vs_after": 0.5077777777777778,
+  "auc_debate_vs_era": 0.5594017094017094
+ }
+}

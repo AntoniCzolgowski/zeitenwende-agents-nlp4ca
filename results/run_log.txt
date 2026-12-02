@@ -149,3 +149,11 @@
 22:23:27 votes B1D: 250 ballots
 22:36:30   batch 250: 4021410 prompt + 35406 new tokens in 783s (45 new tok/s)
 22:36:31 votes F: 250 ballots
+22:53:56   batch 250: 5051165 prompt + 33521 new tokens in 1045s (32 new tok/s)
+22:53:56 ALL GENERATION DONE 11638s total
+22:53:59 CODER units to code: 2616
+22:54:37 CODER units to code: 2616
+22:56:30 MINK speeches: debate 26 | era 334 | after 305 | newest 21st-term sitting 113 dates ['27.11.2026'] to ['25.11.2026']
+22:58:18 MINK windows {'DEBATE': 78, 'ERA': 150, 'AFTER': 150} of 128 tokens
+22:58:24 MINK summary {"mean": {"DEBATE": -17.49997383508926, "ERA": -17.924952880859372, "AFTER": -17.966560892486573}, "auc_debate_vs_after": 0.5842735042735042, "auc_era_vs_after": 0.5084, "auc_debate_vs_era": 0.5716239316239317}
+22:58:24 MINK MINK DONE
