@@ -23,3 +23,13 @@
 20:17:34   batch 90: 909175 prompt + 145737 new tokens in 334s (436 new tok/s)
 20:18:01   batch 70: 120123 prompt + 8632 new tokens in 27s (320 new tok/s)
 20:18:01 slot 7 Alexander Dobrindt: 70 debates + 20 prepared
+20:23:16   batch 90: 956393 prompt + 124175 new tokens in 315s (394 new tok/s)
+20:23:39   batch 70: 102737 prompt + 8483 new tokens in 23s (363 new tok/s)
+20:23:40 slot 8 Dr. Robert Habeck: 70 debates + 20 prepared
+20:29:19   batch 90: 922846 prompt + 150342 new tokens in 339s (443 new tok/s)
+20:29:45   batch 70: 124609 prompt + 8370 new tokens in 27s (315 new tok/s)
+20:29:46 slot 9 Tino Chrupalla: 70 debates + 20 prepared
+20:33:57   batch 90: 940854 prompt + 101731 new tokens in 252s (404 new tok/s)
+20:34:18   batch 70: 85222 prompt + 7973 new tokens in 21s (385 new tok/s)
+20:34:18 slot 10 Christian Dürr: 70 debates + 20 prepared
+20:39:32   batch 90: 929497 prompt + 136834 new tokens in 314s (436 new tok/s)
