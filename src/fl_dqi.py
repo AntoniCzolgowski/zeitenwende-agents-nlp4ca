@@ -25,7 +25,20 @@ from sklearn.metrics import f1_score
 from sklearn.model_selection import StratifiedKFold
 from transformers import (AutoTokenizer, AutoModelForSequenceClassification, Trainer, TrainingArguments,
                           set_seed, DataCollatorWithPadding)
-from datasets import Dataset
+
+
+class Enc(torch.utils.data.Dataset):
+    def __init__(self, df, tok):
+        self.enc = tok(df['text'].tolist(), truncation=True, max_length=256)
+        self.y = df['label'].tolist()
+
+    def __len__(self):
+        return len(self.y)
+
+    def __getitem__(self, i):
+        item = {k: v[i] for k, v in self.enc.items()}
+        item['labels'] = self.y[i]
+        return item
 
 DATA = '/projects/ancz7294/ext/AQuA/data/europolis/europolis_de_translated.csv'
 OUT = '/projects/ancz7294/er/fl_models'
@@ -43,7 +56,7 @@ def load(dim):
 def train(df, n, outdir, tok):
     set_seed(42)
     model = AutoModelForSequenceClassification.from_pretrained(MODEL, num_labels=n)
-    ds = Dataset.from_pandas(df).map(lambda b: tok(b['text'], truncation=True, max_length=256), batched=True)
+    ds = Enc(df, tok)
     args = TrainingArguments(output_dir=outdir, learning_rate=2e-5, num_train_epochs=4,
                              per_device_train_batch_size=16, weight_decay=0.01, seed=42,
                              save_strategy='no', logging_steps=50, report_to=[])
