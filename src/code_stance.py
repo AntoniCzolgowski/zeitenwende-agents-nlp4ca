@@ -48,9 +48,11 @@ if __name__ == '__main__':
     def parse(t):
         t = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip()
         m = re.search(r'\[.*\]', t, re.S)
-        try: return json.loads(m.group(0)) if m else None
-        except Exception: pass
-        # tolerant reading: the quote often holds unescaped quotation marks (speakers citing a word), which breaks JSON
+        if m:
+            try: return json.loads(m.group(0))
+            except Exception: pass
+        # tolerant reading: the answer often comes without the outer brackets, or the quote holds unescaped
+        # quotation marks (speakers citing a word), and either breaks JSON
         out = [{'theme': a.strip(), 'quote': b.strip()} for a, b in
                re.findall(r'"theme"\s*:\s*"([^"]+)"\s*,\s*"quote"\s*:\s*"(.*?)"\s*\}', t, re.S)]
         return out or None
