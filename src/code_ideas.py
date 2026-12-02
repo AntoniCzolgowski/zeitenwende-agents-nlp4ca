@@ -31,7 +31,7 @@ units = [u for u in units if (u['cond'], u['run'], u['slot']) not in seen]
 if args.limit: units = units[:args.limit]
 log('units to code:', len(units))
 from vllm import LLM, SamplingParams
-kw = dict(model=args.model, dtype='bfloat16', max_model_len=16384, gpu_memory_utilization=0.92, enable_prefix_caching=True, seed=0)
+kw = dict(model=args.model, dtype='bfloat16', max_model_len=16384, gpu_memory_utilization=0.92, enable_prefix_caching=True, seed=0, max_num_seqs=512)
 if args.quant == 'fp8': kw['quantization'] = 'fp8'
 llm = LLM(**kw)
 SYS = ('You are a careful annotator of German parliamentary speeches. You answer only with JSON.')
