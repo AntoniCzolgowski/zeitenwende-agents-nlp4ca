@@ -1,0 +1,399 @@
+{
+ "n_speeches": 46781,
+ "tokens": 12937172,
+ "types": 41232,
+ "affect_kept": 347,
+ "cognition_kept": 133,
+ "overlap_dropped": 0,
+ "nearest": {
+  "affect": [
+   [
+    "wut",
+    0.728
+   ],
+   [
+    "hasslich",
+    0.717
+   ],
+   [
+    "hilflos",
+    0.706
+   ],
+   [
+    "entsetz",
+    0.687
+   ],
+   [
+    "ohnmacht",
+    0.683
+   ],
+   [
+    "widerwart",
+    0.679
+   ],
+   [
+    "veracht",
+    0.675
+   ],
+   [
+    "niedertracht",
+    0.671
+   ],
+   [
+    "brutalitat",
+    0.666
+   ],
+   [
+    "grausam",
+    0.665
+   ],
+   [
+    "unbeschreib",
+    0.663
+   ],
+   [
+    "verzweifl",
+    0.662
+   ],
+   [
+    "barbarei",
+    0.661
+   ],
+   [
+    "beleidigt",
+    0.653
+   ],
+   [
+    "zorn",
+    0.652
+   ],
+   [
+    "furchtbar",
+    0.651
+   ],
+   [
+    "brutal",
+    0.638
+   ],
+   [
+    "zynismus",
+    0.637
+   ],
+   [
+    "schandlich",
+    0.637
+   ],
+   [
+    "verhohnt",
+    0.636
+   ],
+   [
+    "verhohn",
+    0.633
+   ],
+   [
+    "feig",
+    0.631
+   ],
+   [
+    "demagog",
+    0.629
+   ],
+   [
+    "gleichgult",
+    0.627
+   ],
+   [
+    "menschenveracht",
+    0.627
+   ],
+   [
+    "ekelhaft",
+    0.627
+   ],
+   [
+    "erschutternd",
+    0.626
+   ],
+   [
+    "verharmlos",
+    0.626
+   ],
+   [
+    "zynisch",
+    0.619
+   ],
+   [
+    "schockiert",
+    0.618
+   ],
+   [
+    "entsetzt",
+    0.618
+   ],
+   [
+    "homophob",
+    0.616
+   ],
+   [
+    "barbar",
+    0.613
+   ],
+   [
+    "unfassbar",
+    0.612
+   ],
+   [
+    "unertrag",
+    0.61
+   ],
+   [
+    "geschichtsvergess",
+    0.609
+   ],
+   [
+    "verschwor",
+    0.608
+   ],
+   [
+    "beschimpf",
+    0.607
+   ],
+   [
+    "arroganz",
+    0.607
+   ],
+   [
+    "grauenvoll",
+    0.605
+   ]
+  ],
+  "cognition": [
+   [
+    "beurteil",
+    0.601
+   ],
+   [
+    "objektiv",
+    0.574
+   ],
+   [
+    "unscharf",
+    0.558
+   ],
+   [
+    "interpretation",
+    0.536
+   ],
+   [
+    "subjektiv",
+    0.524
+   ],
+   [
+    "bewert",
+    0.522
+   ],
+   [
+    "einordn",
+    0.518
+   ],
+   [
+    "analysi",
+    0.512
+   ],
+   [
+    "ungenau",
+    0.51
+   ],
+   [
+    "erforder",
+    0.509
+   ],
+   [
+    "nachzuweis",
+    0.503
+   ],
+   [
+    "unkenntnis",
+    0.49
+   ],
+   [
+    "legitimi",
+    0.483
+   ],
+   [
+    "unterscheid",
+    0.479
+   ],
+   [
+    "unvollstand",
+    0.478
+   ],
+   [
+    "basi",
+    0.472
+   ],
+   [
+    "rational",
+    0.47
+   ],
+   [
+    "beeinfluss",
+    0.464
+   ],
+   [
+    "konstruiert",
+    0.464
+   ],
+   [
+    "beurteilt",
+    0.464
+   ],
+   [
+    "plausibel",
+    0.463
+   ],
+   [
+    "analys",
+    0.461
+   ],
+   [
+    "fehlerhaft",
+    0.458
+   ],
+   [
+    "sachverhalt",
+    0.457
+   ],
+   [
+    "begrund",
+    0.455
+   ],
+   [
+    "epidemiolog",
+    0.454
+   ],
+   [
+    "beruh",
+    0.454
+   ],
+   [
+    "verhaltensweis",
+    0.453
+   ],
+   [
+    "rechtfert",
+    0.453
+   ],
+   [
+    "tatbestandsmerkmal",
+    0.451
+   ],
+   [
+    "offenkund",
+    0.445
+   ],
+   [
+    "widerleg",
+    0.444
+   ],
+   [
+    "differenzi",
+    0.443
+   ],
+   [
+    "nachweisbar",
+    0.443
+   ],
+   [
+    "beweggrund",
+    0.443
+   ],
+   [
+    "ableit",
+    0.443
+   ],
+   [
+    "vorgehensweis",
+    0.441
+   ],
+   [
+    "unzulass",
+    0.438
+   ],
+   [
+    "fehleinschatz",
+    0.437
+   ],
+   [
+    "kausalitat",
+    0.436
+   ]
+  ]
+ },
+ "by_party_wp19_20": [
+  {
+   "redner_fraktion": "AfD",
+   "mean": 0.9361,
+   "std": 0.2193,
+   "count": 3653
+  },
+  {
+   "redner_fraktion": "BÜNDNIS 90/DIE GRÜNEN",
+   "mean": 0.8669,
+   "std": 0.1979,
+   "count": 3178
+  },
+  {
+   "redner_fraktion": "CDU/CSU",
+   "mean": 0.7897,
+   "std": 0.2059,
+   "count": 6686
+  },
+  {
+   "redner_fraktion": "DIE LINKE",
+   "mean": 0.9219,
+   "std": 0.223,
+   "count": 2956
+  },
+  {
+   "redner_fraktion": "FDP",
+   "mean": 0.8284,
+   "std": 0.188,
+   "count": 3393
+  },
+  {
+   "redner_fraktion": "SPD",
+   "mean": 0.8324,
+   "std": 0.2029,
+   "count": 4778
+  },
+  {
+   "redner_fraktion": "fraktionslos",
+   "mean": 0.9275,
+   "std": 0.1934,
+   "count": 216
+  }
+ ],
+ "by_term": [
+  {
+   "wahlperiode": 18,
+   "mean": 0.7861,
+   "std": 0.2141,
+   "count": 18490
+  },
+  {
+   "wahlperiode": 19,
+   "mean": 0.8404,
+   "std": 0.2119,
+   "count": 26898
+  },
+  {
+   "wahlperiode": 20,
+   "mean": 0.8683,
+   "std": 0.1982,
+   "count": 1328
+  }
+ ],
+ "seconds": 67
+}
