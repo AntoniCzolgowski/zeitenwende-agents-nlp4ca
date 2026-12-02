@@ -141,3 +141,6 @@
 21:44:07   batch 10: 169050 prompt + 2332 new tokens in 32s (73 new tok/s)
 21:44:12   batch 1: 4145 prompt + 196 new tokens in 6s (35 new tok/s)
 21:44:12 votes A: 500 ballots
+22:10:16   batch 500: 8028905 prompt + 70912 new tokens in 1563s (45 new tok/s)
+22:10:25   batch 10: 25602 prompt + 1490 new tokens in 9s (170 new tok/s)
+22:10:25 votes B0D: 250 ballots
