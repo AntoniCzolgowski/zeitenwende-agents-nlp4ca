@@ -48,7 +48,7 @@ def load():
     return tok, model
 
 
-def predict(texts, tok, model, bs=32):
+def predict(texts, tok, model, bs=int(__import__('os').environ.get('BS', '32'))):
     dev = next(model.parameters()).device
     lens = [len(t) for t in texts]
     order = np.argsort(lens)
