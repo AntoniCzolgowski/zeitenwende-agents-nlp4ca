@@ -1,0 +1,13 @@
+19:41:02 loaded google/gemma-4-31B-it fp8 64s
+19:41:02 already on disk: 0 speeches
+19:41:02 phase 1: B0 openings x20
+19:43:00   batch 20: 113920 prompt + 51303 new tokens in 118s (434 new tok/s)
+19:43:00 phase 1: B1 openings x20
+19:45:04   batch 20: 116140 prompt + 56827 new tokens in 124s (459 new tok/s)
+19:45:04 slot 1 Friedrich Merz: 70 debates + 20 prepared
+19:50:29   batch 90: 667059 prompt + 224146 new tokens in 325s (690 new tok/s)
+19:51:04   batch 70: 182965 prompt + 8617 new tokens in 35s (248 new tok/s)
+19:51:04 slot 2 Annalena Baerbock: 70 debates + 20 prepared
+19:56:18   batch 90: 828604 prompt + 160614 new tokens in 314s (511 new tok/s)
+19:56:45   batch 70: 133329 prompt + 8383 new tokens in 27s (305 new tok/s)
+19:56:45 slot 3 Dr. Alice Weidel: 70 debates + 20 prepared
