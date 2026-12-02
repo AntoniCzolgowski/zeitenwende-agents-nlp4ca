@@ -1,0 +1,18 @@
+theme	REAL	A
+LNG terminals	0.0	0.162
+stop arms to Ukraine	0.0	0.108
+ceasefire, troop withdrawal	0.04	0.086
+end Russian energy dependence	0.08	0.29
+relief for prices at home	0.08	0.09
+talks, diplomacy	0.08	0.284
+freeze assets, oligarchs	0.08	0.07
+SWIFT exclusion	0.12	0.082
+renewables, energy transition	0.12	0.354
+gas and coal reserves	0.12	0.004
+UN, war crimes court	0.12	0.002
+NATO eastern flank	0.16	0.106
+100 billion fund	0.16	0.638
+refugees, humanitarian aid	0.2	0.048
+weapons to Ukraine	0.2	0.632
+more sanctions	0.28	0.156
+stronger Bundeswehr	0.4	0.106

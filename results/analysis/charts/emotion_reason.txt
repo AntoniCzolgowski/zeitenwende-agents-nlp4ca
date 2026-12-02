@@ -1,0 +1,6 @@
+real MPs	1.17
+agents, debate	1.15
+agents, prepared	1.16
+party label only	1.13
++ bio and wiki	1.10
++ party record	1.15

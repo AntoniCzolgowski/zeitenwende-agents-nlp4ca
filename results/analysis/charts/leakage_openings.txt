@@ -1,0 +1,2 @@
+no secret	0%
+with secret	100%

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="619.2pt" height="280.8pt" viewBox="0 0 619.2 280.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T01:16:17.112888</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 280.8 
+L 619.2 280.8 
+L 619.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 229.21 262.44 
+L 600.84 262.44 
+L 600.84 18.36 
+L 229.21 18.36 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 229.21 251.345455 
+L 229.21 251.345455 
+L 229.21 203.486631 
+L 229.21 203.486631 
+z
+" clip-path="url(#pe2356dc4fb)" style="fill: #1f3fbf"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 229.21 164.329412 
+L 519.700783 164.329412 
+L 519.700783 116.470588 
+L 229.21 116.470588 
+z
+" clip-path="url(#pe2356dc4fb)" style="fill: #1f3fbf"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 229.21 77.313369 
+L 315.923667 77.313369 
+L 315.923667 29.454545 
+L 229.21 29.454545 
+z
+" clip-path="url(#pe2356dc4fb)" style="fill: #1a1a1a"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="text_1">
+      <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: end; fill: #1f3fbf" x="222.21" y="234.056668" transform="rotate(-0 222.21 234.056668)">agents, did not</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="text_2">
+      <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: end; fill: #1f3fbf" x="222.21" y="147.040625" transform="rotate(-0 222.21 147.040625)">agents, heard Scholz</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="text_3">
+      <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: end; fill: #1a1a1a" x="222.21" y="60.024582" transform="rotate(-0 222.21 60.024582)">real MPs</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.21 262.44 
+L 229.21 18.36 
+" style="fill: none; stroke: #767676; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: start; fill: #1f3fbf" x="234.78445" y="231.151394" transform="rotate(-0 234.78445 231.151394)">0%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: start; fill: #1f3fbf" x="525.275233" y="144.135352" transform="rotate(-0 525.275233 144.135352)">94%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 17px; font-family: 'Courier Prime'; text-anchor: start; fill: #1a1a1a" x="321.498117" y="57.119309" transform="rotate(-0 321.498117 57.119309)">28%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe2356dc4fb">
+   <rect x="229.21" y="18.36" width="371.63" height="244.08"/>
+  </clipPath>
+ </defs>
+</svg>
