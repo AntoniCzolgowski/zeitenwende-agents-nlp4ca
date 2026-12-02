@@ -15,8 +15,15 @@ import sys, time
 import numpy as np
 import pandas as pd
 import torch
-from transformers import AutoTokenizer, AutoAdapterModel
-from transformers.adapters.composition import Parallel
+from transformers import AutoTokenizer
+try:  # 'aqua' env: adapter-transformers 3.2.1, the library AQuA was released with (CPU only here)
+    from transformers import AutoAdapterModel
+    from transformers.adapters.composition import Parallel
+    LIB = 'adapter-transformers'
+except ImportError:  # 'dq' env: its successor, the adapters library, for the Blackwell GPU
+    from adapters import AutoAdapterModel
+    from adapters.composition import Parallel
+    LIB = 'adapters'
 
 AQUA = '/projects/ancz7294/ext/AQuA'
 TASKS = ["relevance", "fact", "opinion", "justification", "solproposal", "addknowledge", "question",
@@ -72,7 +79,9 @@ def main():
         p = predict(ref['comment_de'].tolist(), tok, model)
         agree = {t: float((p[:, j] == ref[t + '_ad'].values).mean()) for j, t in enumerate(TASKS)}
         corr = float(np.corrcoef(score(p), ref['score'].values)[0, 1])
+        print('LIB', LIB, 'DEVICE', next(model.parameters()).device, flush=True)
         print('AGREEMENT', agree, flush=True)
+        pd.DataFrame(p, columns=TASKS).to_csv(f'aqua_val_preds_{LIB}.tsv', sep='\t', index=False)
         print('SCORE_CORR', corr, 'MEAN_ABS_DIFF', float(np.abs(score(p) - ref['score'].values).mean()), flush=True)
         return
     inp, col, outp = sys.argv[1:4]
