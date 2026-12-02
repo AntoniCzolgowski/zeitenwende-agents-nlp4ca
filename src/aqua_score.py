@@ -91,6 +91,8 @@ def main():
     for j, t in enumerate(TASKS):
         df[t + '_ad'] = p[:, j]
     df['aqua'] = score(p)
+    if __import__('os').environ.get('DROP_TEXT'):
+        df = df.drop(columns=[col])
     df.to_csv(outp, sep='\t', index=False)
     print('AQUADONE', len(df), flush=True)
 

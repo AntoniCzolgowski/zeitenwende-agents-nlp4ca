@@ -117,6 +117,8 @@ def predict(inp, col, outp):
         if torch.cuda.is_available():
             model = model.cuda()
         df['fl_' + dim] = predict_texts(model, tok, texts)
+    if os.environ.get('DROP_TEXT'):
+        df = df.drop(columns=[col])
     df.to_csv(outp, sep='\t', index=False)
     print('FLPRED', len(df), flush=True)
 
