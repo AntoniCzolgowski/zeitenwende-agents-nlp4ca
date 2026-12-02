@@ -157,3 +157,5 @@
 22:58:18 MINK windows {'DEBATE': 78, 'ERA': 150, 'AFTER': 150} of 128 tokens
 22:58:24 MINK summary {"mean": {"DEBATE": -17.49997383508926, "ERA": -17.924952880859372, "AFTER": -17.966560892486573}, "auc_debate_vs_after": 0.5842735042735042, "auc_era_vs_after": 0.5084, "auc_debate_vs_era": 0.5716239316239317}
 22:58:24 MINK MINK DONE
+23:30:42 CODER units to code: 2616
+23:35:41 CODER units to code: 2616
