@@ -49,15 +49,8 @@ beschlussempfehlung ausschuss überweisung abstimmung aussprache
 
 
 def stopwords():
-    try:
-        from nltk.corpus import stopwords as sw
-        words = set(sw.words('german'))
-    except LookupError:
-        import nltk
-        nltk.download('stopwords', quiet=True)
-        from nltk.corpus import stopwords as sw
-        words = set(sw.words('german'))
-    return words
+    from nltk.corpus import stopwords as sw  # NLTK German list, downloaded beforehand
+    return set(sw.words('german'))
 
 
 STEM = GermanStemmer()
@@ -141,9 +134,9 @@ def main():
     t0 = time.time()
     df = load_corpus()
     print(f'{len(df)} speeches before {CUTOFF}, terms {sorted(df.wahlperiode.unique())}', flush=True)
-    with Pool(int(os.environ.get('NPROC', '30')), initializer=init) as p:
+    init()  # load stopwords once; forked workers inherit them
+    with Pool(int(os.environ.get('NPROC', '30'))) as p:
         docs = p.map(prep, df['rede_text'].tolist(), chunksize=500)
-    init()
     counts = Counter(t for d in docs for t in d)
     keep = {w for w, c in counts.items() if c >= 10}
     docs = [[t for t in d if t in keep] for d in docs]
