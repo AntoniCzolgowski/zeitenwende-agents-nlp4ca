@@ -27,6 +27,7 @@ FLAGS = {
     'fund_100bn': r'100\s*Milliarden|hundert\s+Milliarden|Sondervermögen',
     'two_percent': r'(?:zwei|2)\s*Prozent',
     'lng': r'\bLNG\b|Flüssiggas|Brunsbüttel|Wilhelmshaven',
+    'zeitenwende': r'Zeitenwende',  # the word Scholz made famous in this speech
 }
 WORD = re.compile(r'[a-zäöüß]{4,}')
 
