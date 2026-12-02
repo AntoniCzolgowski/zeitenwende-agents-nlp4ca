@@ -10,7 +10,7 @@ split files hold comment IDs whose texts are only available from the authors on 
 Training settings: lr 2e-5, 4 epochs, batch 16, max length 256, weight decay 0.01, seed 42 (standard
 fine-tuning values, not taken from their paper). Dimensions: justification level (4 levels),
 content of justification / common good (3 levels), respect toward groups (3 levels), storytelling (0/1),
-on the label scales of the Europolis coding as released with AQuA.
+interactivity (4 levels, run second), on the label scales of the Europolis coding as released with AQuA.
 
 Usage:
   python fl_dqi.py cv                    -> 5-fold CV report (macro-F1 vs majority baseline) per dimension
@@ -43,7 +43,8 @@ class Enc(torch.utils.data.Dataset):
 DATA = '/projects/ancz7294/ext/AQuA/data/europolis/europolis_de_translated.csv'
 OUT = '/projects/ancz7294/er/fl_models'
 MODEL = 'deepset/gbert-base'
-DIMS = {'justification': 4, 'cGood': 3, 'respect': 3, 'storytelling': 2}
+ALL_DIMS = {'justification': 4, 'cGood': 3, 'respect': 3, 'storytelling': 2, 'interactivity': 4}
+DIMS = {k: ALL_DIMS[k] for k in os.environ.get('FL_DIMS', 'justification,cGood,respect,storytelling').split(',')}
 
 
 def load(dim):
@@ -94,7 +95,7 @@ def cv():
         rep[dim] = {'macro_f1_mean': float(np.mean(f1s)), 'macro_f1_sd': float(np.std(f1s)),
                     'majority_macro_f1': float(np.mean(base)), 'folds': [float(x) for x in f1s], 'n': len(df)}
     os.makedirs(OUT, exist_ok=True)
-    json.dump(rep, open(f'{OUT}/cv_report.json', 'w'), indent=1)
+    json.dump(rep, open(f"{OUT}/cv_report_{'_'.join(DIMS)}.json", 'w'), indent=1)
     print('FLCV', json.dumps(rep), flush=True)
 
 
@@ -110,7 +111,7 @@ def fit():
 def predict(inp, col, outp):
     df = pd.read_csv(inp, sep='\t')
     texts = df[col].astype(str).tolist()
-    for dim in DIMS:
+    for dim in [d for d in ALL_DIMS if os.path.isdir(f'{OUT}/{d}')]:
         tok = AutoTokenizer.from_pretrained(f'{OUT}/{dim}')
         model = AutoModelForSequenceClassification.from_pretrained(f'{OUT}/{dim}')
         if torch.cuda.is_available():
