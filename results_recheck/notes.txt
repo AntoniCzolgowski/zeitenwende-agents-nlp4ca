@@ -1,0 +1,31 @@
+borderline: idx10 weapons (thanks for talks incl. deliveries) coded present
+borderline: idx17 reject fund (disparaging "Sonderkonten aus dem Hut") + stronger Bundeswehr (criticism of neglect + "glaubwürdige Abschreckung") both coded present
+borderline: idx6 stronger Bundeswehr ("Abschreckung stärker wird", predictive) coded absent
+borderline: idx12 talks (dialogue with intl community, "nicht mit dem Aggressor") coded absent
+borderline: idx18 NATO flank ("Jeder Quadratmeter des Bündnisgebiets muss geschützt werden") coded present
+borderline: idx19 LNG ("Es reicht nicht aus, nun LNG-Terminals in Eile zu bauen") coded absent; renewables ("Transformation zu energieunabhängiger Industrie ... Klimaschutz") coded present
+borderline: idx22 energy dependence ("Energiesouveränität", Russia not named) coded present
+borderline: idx10 fund ("können wir auch darüber reden", only financing queried) coded neither support nor reject
+borderline: idx26 NATO flank (deterrence so war doesn't spread to eastern allies) coded present; talks ("Brücken zur Zivilgesellschaft") coded absent
+borderline: idx27 sanctions ("Druck gegen das russische Regime", word Sanktionen absent) coded absent; ceasefire ("er hat es in der Hand, das Töten zu beenden") absent
+borderline: idx30 fund (demands 2/3 majority support for the outlined plans/Grundgesetzänderung, fund not named) coded present
+rule: theme 4 coded when speaker voices own goal of stronger Bundeswehr/defence capability/deterrence, even alongside fund; not when only the fund or 2% is named
+rule: theme 17 needs explicit eastern allies/flank, defence of alliance territory (Bündnisgebiet, jeder Quadratmeter, Beistand) or support/troops for allies; generic "Bundeswehr able to protect us and our allies" -> theme 4 only
+borderline: idx31 end sanctions (criticises cutting money flows/Nord Stream/Aeroflot ban; word Sanktionen absent) coded present
+revised: idx19 renewables withdrawn (text names neither renewables nor Energiewende; same as idx36 "nicht mehr nur eine Frage des Klimaschutzes") -> absent
+borderline: idx35 talks ("Diplomatie ist wichtig, ja. Aber ...") absent; idx32 talks ("Wir wollen die Diplomatie.") present
+borderline: idx39/idx26 "Brücken" to Russian civil society only -> talks absent
+rule: theme 4 from retrospective criticism of neglect only if speaker states the desired alternative (idx1, idx17 present; idx14, idx38 absent)
+borderline: idx44 LNG ("Die LNG-Terminals sind ein Anfang") present vs idx19 ("Es reicht nicht aus, nun LNG-Terminals in Eile zu bauen") absent
+borderline: idx42 stronger Bundeswehr (laments neglect/"materielle Auszehrung" + wants refocus on territorial defence, while rejecting the fund) present
+borderline: idx40 stronger Bundeswehr ("Es ist gut, in die militärische Sicherheit zu investieren") present
+borderline: idx46 fund/2% ("große Ansage, darüber können wir reden ... kein Blankoscheck") neither; stronger Bundeswehr present; weapons absent
+borderline: idx49 reject fund (disparaging: "Panik ... Geld aus der Tasche ziehen") present; stronger Bundeswehr (only rhetorical "Wo waren diese Milliarden") absent
+borderline: idx50 weapons ("Einigkeit ... von der Diplomatie über Waffenlieferungen bis hin zum Bankensystem") present; SWIFT ("von den internationalen Finanzmärkten ausgeschlossen", SWIFT not named) absent
+borderline: idx52 end sanctions (dismisses sanctions as priced in/pointless) present
+borderline: idx54 stronger Bundeswehr ("Investitionen in die Bundeswehr und das Sondervermögen") present
+borderline: idx56 fund ("was angekündigt worden ist ... umzusetzen", fund not identifiable) absent
+borderline: idx57 talks ("Es geht darum, Verhandlungen wieder zu ermöglichen") present; "weitere notwendige Maßnahmen" not coded as sanctions
+rule: talks present when speaker states wanting/continuing diplomacy even if qualified by strength (idx32, idx58, idx45, idx23); a concessive "Diplomatie ist wichtig, ja" inside a critique (idx35) absent
+borderline: idx60 energy dependence ("unabhängiger machen, besonders von diktatorischen Regimen", energy not named) absent
+borderline: idx61 SWIFT ("finanzielle Sanktionen", SWIFT not named) absent; energy dependence ("Erneuerbare Energien lösen uns von Abhängigkeiten") present

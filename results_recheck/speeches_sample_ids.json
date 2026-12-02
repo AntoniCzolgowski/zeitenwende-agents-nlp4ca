@@ -1,0 +1,332 @@
+[
+{
+"sid": "REAL_0_11",
+"name": "Saskia Esken",
+"group": "SPD"
+},
+{
+"sid": "A_3_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_13",
+"name": "Britta Haßelmann",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "A_0_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "A_0_5",
+"name": "Amira Mohamed Ali",
+"group": "DIE LINKE"
+},
+{
+"sid": "A_1_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_23",
+"name": "Dr. Nils Schmid",
+"group": "SPD"
+},
+{
+"sid": "A_3_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+},
+{
+"sid": "A_0_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "A_2_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_1",
+"name": "Friedrich Merz",
+"group": "CDU/CSU"
+},
+{
+"sid": "REAL_0_25",
+"name": "Frank Schwabe",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_2",
+"name": "Annalena Baerbock",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "REAL_0_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "A_4_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_21",
+"name": "Sanae Abdi",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_12",
+"name": "Patricia Lips",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_4_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "A_0_24",
+"name": "Wolfgang Hellmich",
+"group": "SPD"
+},
+{
+"sid": "A_0_12",
+"name": "Patricia Lips",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_2_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "A_0_13",
+"name": "Britta Haßelmann",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "REAL_0_22",
+"name": "Dr. Matthias Miersch",
+"group": "SPD"
+},
+{
+"sid": "A_0_11",
+"name": "Saskia Esken",
+"group": "SPD"
+},
+{
+"sid": "A_3_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_19",
+"name": "Dirk Wiese",
+"group": "SPD"
+},
+{
+"sid": "A_0_18",
+"name": "Gabriela Heinrich",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_18",
+"name": "Gabriela Heinrich",
+"group": "SPD"
+},
+{
+"sid": "A_1_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "A_0_19",
+"name": "Dirk Wiese",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_10",
+"name": "Christian Dürr",
+"group": "FDP"
+},
+{
+"sid": "REAL_0_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+},
+{
+"sid": "A_0_15",
+"name": "Dr. Dietmar Woidke",
+"group": "SPD"
+},
+{
+"sid": "A_2_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+},
+{
+"sid": "A_1_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+},
+{
+"sid": "A_0_1",
+"name": "Friedrich Merz",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_0_22",
+"name": "Dr. Matthias Miersch",
+"group": "SPD"
+},
+{
+"sid": "A_0_10",
+"name": "Christian Dürr",
+"group": "FDP"
+},
+{
+"sid": "A_2_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_15",
+"name": "Dr. Dietmar Woidke",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_8",
+"name": "Dr. Robert Habeck",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "A_0_8",
+"name": "Dr. Robert Habeck",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "A_1_17",
+"name": "Rüdiger Lucassen",
+"group": "AfD"
+},
+{
+"sid": "A_3_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "A_0_7",
+"name": "Alexander Dobrindt",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_0_23",
+"name": "Dr. Nils Schmid",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_16",
+"name": "Dr. Johann David Wadephul",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_0_20",
+"name": "Johannes Huber",
+"group": "fraktionslos"
+},
+{
+"sid": "A_0_2",
+"name": "Annalena Baerbock",
+"group": "BÜNDNIS 90/DIE GRÜNEN"
+},
+{
+"sid": "A_0_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_6",
+"name": "Dr. Rolf Mützenich",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_3",
+"name": "Dr. Alice Weidel",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "A_0_4",
+"name": "Christian Lindner",
+"group": "FDP"
+},
+{
+"sid": "A_0_21",
+"name": "Sanae Abdi",
+"group": "SPD"
+},
+{
+"sid": "A_0_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_24",
+"name": "Wolfgang Hellmich",
+"group": "SPD"
+},
+{
+"sid": "REAL_0_7",
+"name": "Alexander Dobrindt",
+"group": "CDU/CSU"
+},
+{
+"sid": "A_0_6",
+"name": "Dr. Rolf Mützenich",
+"group": "SPD"
+},
+{
+"sid": "A_0_16",
+"name": "Dr. Johann David Wadephul",
+"group": "CDU/CSU"
+},
+{
+"sid": "REAL_0_5",
+"name": "Amira Mohamed Ali",
+"group": "DIE LINKE"
+},
+{
+"sid": "REAL_0_4",
+"name": "Christian Lindner",
+"group": "FDP"
+},
+{
+"sid": "A_0_25",
+"name": "Frank Schwabe",
+"group": "SPD"
+},
+{
+"sid": "A_4_14",
+"name": "Petr Bystron",
+"group": "AfD"
+},
+{
+"sid": "REAL_0_20",
+"name": "Johannes Huber",
+"group": "fraktionslos"
+},
+{
+"sid": "A_4_9",
+"name": "Tino Chrupalla",
+"group": "AfD"
+}
+]
