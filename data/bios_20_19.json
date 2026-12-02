@@ -1,0 +1,582 @@
+[
+ {
+  "id": "11003231",
+  "order": 0,
+  "name": "Olaf Scholz",
+  "on_the_day": "Bundeskanzler",
+  "fraktion_protocol": null,
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II",
+   "land": "BB"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   14,
+   15,
+   16,
+   17,
+   20
+  ],
+  "bio_de": "Olaf Scholz, geboren 1958 in Osnabrück. Beruf: Rechtsanwalt. Am 27. Februar 2022: Bundeskanzler. Fraktion der Sozialdemokratischen Partei Deutschlands. Mitglied des Bundestages seit 1998 (Wahlperioden 14, 15, 16, 17, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II (BB). Werdegang: 1975 Eintritt in die SPD; 1977 Abitur in Hamburg-Rahlstedt; 1984 Jurastudium erfolgreich beendet; anschließend Zivildienst in einer staatlichen Pflegeeinrichtung; ab 1985 Tätigkeit als Rechtsanwalt und Fachanwalt für Arbeitsrecht. 1982 bis 1988 stellvertretender Bundesvorsitzender der Jusos. 1998 bis 2001 und 2002 bis 2011 sowie ab 2021 Mitglied des Deutschen Bundestages. 2002 bis 2004 Generalsekretär der SPD; 2005 bis 2007 parlamentarischer Geschäftsführer der SPD-Bundestagsfraktion; 2007 bis 2009 Bundesminister für Arbeit und Soziales; 2009 bis 2011 stellvertretender Vorsitzender der SPD-Bundestagsfraktion; 2011 bis 2018 Erster Bürgermeister der Freien und Hansestadt Hamburg; Februar bis April 2018 kommissarisches Amt des SPD-Parteivorsitzenden; bis 2019 stellvertretender Bundesvorsitzender der SPD. März 2018 bis Dezember 2021 Bundesminister der Finanzen;",
+  "dropped": [
+   "2021 bis 2025 Bundeskanzler der Bundesrepublik Deutschland."
+  ]
+ },
+ {
+  "id": "11002735",
+  "order": 1,
+  "name": "Friedrich Merz",
+  "on_the_day": "Mitglied des Bundestages, CDU/CSU",
+  "fraktion_protocol": "CDU/CSU",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Hochsauerlandkreis",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union",
+  "wahlperioden_bis_20": [
+   13,
+   14,
+   15,
+   16,
+   20
+  ],
+  "bio_de": "Friedrich Merz, geboren 1955 in Brilon. Beruf: Rechtsanwalt. Am 27. Februar 2022: Mitglied des Bundestages, CDU/CSU. Mitglied des Bundestages seit 1994 (Wahlperioden 13, 14, 15, 16, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Hochsauerlandkreis (NW). Funktionen am 27. Februar 2022: Vorsitzender, Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union (seit 15.02.2022). Werdegang: 1975 Abitur; 1975 bis 1976 Wehrdienst; 1976 bis 1981 Studium der Rechts- und Staatswissenschaften in Bonn; 1982 Erstes juristisches Staatsexamen in Düsseldorf; 1982 bis 1985 Referendarzeit am Landgericht Saarbrücken; 1985 Zweites juristisches Staatsexamen in Saarbrücken. 1985 bis 1986 Richter (Amtsgericht Saarbrücken) ; seit 1986 Rechtsanwalt; 1986 bis 1989 Referent beim Verband der Chemischen Industrie Frankfurt/Bonn; 2005 bis 2014 Partner der internationalen Anwaltskanzlei Mayer Brown LLP, Chicago/Düsseldorf; 2014 bis 2021 Senior Counsel bei Mayer Brown LLP. 1989 bis 1994 Mitglied des Europäischen Parlaments; 1994 bis 2009 und seit 2021 Mitglied des Deutschen Bundestages; 1998 bis 2000 und 2002 bis 2004 stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion; 2000 bis 2002 Vorsitzender der CDU/CSU-Bundestagsfraktion; 2009 bis 2019 Vorsitzender der Atlantik-Brücke e. V.; 2019 bis 2021 Vizepräsident des Wirtschaftsrats der CDU e. V.; seit Februar 2022 Vorsitzender der CDU-Deutschlands; seit 6.",
+  "dropped": [
+   "von Februar 2022 bis Mai 2025 Vorsitzender der CDU/CSU-Bundestagsfraktion;",
+   "Mai 2025 Bundeskanzler der Bundesrepublik Deutschland."
+  ]
+ },
+ {
+  "id": "11004245",
+  "order": 2,
+  "name": "Annalena Baerbock",
+  "on_the_day": "Bundesministerin des Auswärtigen",
+  "fraktion_protocol": null,
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II",
+   "land": "BB"
+  },
+  "fraktion_stammdaten": "Fraktion BÜNDNIS 90/DIE GRÜNEN",
+  "wahlperioden_bis_20": [
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Annalena Baerbock, geboren 1980 in Hannover. Beruf: Völkerrechtlerin. Am 27. Februar 2022: Bundesministerin des Auswärtigen. Fraktion BÜNDNIS 90/DIE GRÜNEN. Mitglied des Bundestages seit 2013 (Wahlperioden 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II (BB).",
+  "dropped": []
+ },
+ {
+  "id": "11004930",
+  "order": 3,
+  "name": "Dr. Alice Weidel",
+  "on_the_day": "Mitglied des Bundestages, AfD",
+  "fraktion_protocol": "AfD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Bodensee",
+   "land": "BW"
+  },
+  "fraktion_stammdaten": "Fraktion Alternative für Deutschland",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Dr. Alice Weidel, geboren 1979 in Gütersloh. Beruf: Dipl.-Kauffrau, Dipl.-Volkswirtin. Am 27. Februar 2022: Mitglied des Bundestages, AfD. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Bodensee (BW). Funktionen am 27. Februar 2022: Vorsitzende, Fraktion Alternative für Deutschland (seit 26.10.2021). Werdegang: Abitur; Studium der Volkswirtschaftslehre (Diplom Volkswirtin); Studium der Betriebswirtschaftslehre (Diplom Kauffrau); Promotion Volkswirtschaftslehre (Dr.rer.pol.). Als Analystin und Vice President in der Kapitalanlageberatung und im Vorstandsbüro von führenden Finanzunternehmen beschäftigt; Leitung Beteiligungsmanagement und Erschließung neuer Märkte für eine international tätige Unternehmensgruppe der Nahrungsmittelindustrie; mehrjährige Auslandserfahrung in Asien mit Fokus auf China sowie in Europa und USA; Mitgründung, Beratung und Aufbau von Start-up -Unternehmen. Fraktionsvorsitzende der AfD-Bundestagsfraktion; Bundessprecherin der Alternative für Deutschland.",
+  "dropped": []
+ },
+ {
+  "id": "11004097",
+  "order": 4,
+  "name": "Christian Lindner",
+  "on_the_day": "Bundesminister der Finanzen",
+  "fraktion_protocol": null,
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Rheinisch-Bergischer Kreis",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Freien Demokratischen Partei",
+  "wahlperioden_bis_20": [
+   17,
+   19,
+   20
+  ],
+  "bio_de": "Christian Lindner, geboren 1979 in Wuppertal. Beruf: Politikwissenschaftler. Am 27. Februar 2022: Bundesminister der Finanzen. Fraktion der Freien Demokratischen Partei. Mitglied des Bundestages seit 2009 (Wahlperioden 17, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Rheinisch-Bergischer Kreis (NW).",
+  "dropped": []
+ },
+ {
+  "id": "11004823",
+  "order": 5,
+  "name": "Amira Mohamed Ali",
+  "on_the_day": "Mitglied des Bundestages, DIE LINKE",
+  "fraktion_protocol": "DIE LINKE",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Oldenburg - Ammerland",
+   "land": "NI"
+  },
+  "fraktion_stammdaten": "Fraktion DIE LINKE.",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Amira Mohamed Ali, geboren 1980 in Hamburg. Beruf: Rechtsanwältin. Am 27. Februar 2022: Mitglied des Bundestages, DIE LINKE. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Oldenburg - Ammerland (NI). Funktionen am 27. Februar 2022: Vorsitzende, Fraktion DIE LINKE. (seit 26.10.2021).",
+  "dropped": []
+ },
+ {
+  "id": "11003599",
+  "order": 6,
+  "name": "Dr. Rolf Mützenich",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Köln III",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Dr. Rolf Mützenich, geboren 1959 in Köln. Beruf: Dipl.-Politikwissenschaftler. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2002 (Wahlperioden 15, 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Köln III (NW). Funktionen am 27. Februar 2022: Vorsitzender, Fraktion der Sozialdemokratischen Partei Deutschlands (seit 26.10.2021). Werdegang: 1975 Hauptschulabschluss; 1978 Abitur; 1979 Studium der Politikwissenschaft, Geschichte und Wirtschaftswissenschaft in Bonn, Duisburg und Bremen; 1990 Diplom; 1991 Promotion. Ab 1991 verschiedene Tätigkeiten in der Landesregierung Nordrhein-Westfalen und der Landtagsfraktion. Juni 2001 bis Oktober 2002: Leiter des Büros des Präsidenten des nordrhein-westfälischen Landtags. Seit 1975 Mitglied der SPD; 1977 bis 1987 u.a. Vorsitzender der Jungsozialisten im Ortsverein der SPD; Beisitzer bzw. Schriftführer im Ortsvereinsvorstand; stellvertretender Vorsitzender der Jungsozialisten im Unterbezirk Köln; 1989 bis 1993 Mitglied der Sicherheitspolitischen Kommission des SPD-Parteivorstandes; 2001 bis 2005 Mitglied der Bundeskontrollkommission der SJD \"Die Falken\". Funktionen in der SPD-Bundestagsfraktion: 2004 bis 2009 abrüstungs- und nahostpolitischer Sprecher; November 2009 bis Dezember 2013 außenpolitischer Sprecher; Dezember 2013 bis Juni 2019 Stellvertretender Fraktionsvorsitzender für die Bereiche Außenpolitik, Verteidigung, Menschenrechte und wirtschaftliche Zusammenarbeit; 4. Juni 2019 Kommissarischer Vorsitzender der SPD-Bundestagsfraktion; 20. Legislaturperiode: Vorsitzender der SPD-Bundestagsfraktion. Vorsitzender des Kuratoriums des Max-Planck-Instituts für Gesellschaftsforschung; Mitglied der Vereinten Dienstleistungsgewerkschaft; Mitglied des Arbeitskreises für das ausländische Kind e.V.; Mitglied der Sozialistischen Jugend Deutschland - Die Falken; Mitglied des Förderkreises des Archivs der Arbeiterjugendbewegung Mitglied Kindernöte e.V.. Funktionen innerhalb der SPD-Bundestagsfraktion: 2004 bis 2009 abrüstungs- und nahostpolitischer Sprecher; November 2009 bis Dezember 2013 außenpolitischer Sprecher; Dezember 2013 bis Juni 2019 Stellvertretender Fraktionsvorsitzender für die Bereiche Außenpolitik, Verteidigung, Menschenrechte und wirtschaftliche Zusammenarbeit; 4. Juni bis 24. September 2019 Kommissarischer Vorsitzender der SPD-Bundestagsfraktion; 20. Legislaturperiode: Vorsitzender der SPD-Bundestagsfraktion.",
+  "dropped": []
+ },
+ {
+  "id": "11003516",
+  "order": 7,
+  "name": "Alexander Dobrindt",
+  "on_the_day": "Mitglied des Bundestages, CDU/CSU",
+  "fraktion_protocol": "CDU/CSU",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Weilheim",
+   "land": "BY"
+  },
+  "fraktion_stammdaten": "Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union",
+  "wahlperioden_bis_20": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Alexander Dobrindt, geboren 1970 in Peißenberg. Beruf: Dipl.-Soziologe. Am 27. Februar 2022: Mitglied des Bundestages, CDU/CSU. Mitglied des Bundestages seit 2002 (Wahlperioden 15, 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Weilheim (BY). Funktionen am 27. Februar 2022: Erster Stellvertr. Vorsitzender und Vorsitzender der CSU-Landesgruppe, Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union (seit 26.10.2021). Werdegang: 1989 Abitur am Gymnasium in Weilheim; 1989 bis 1995 Studium der Soziologie an der Ludwig-Maximilians-Universität in München; 1995 Abschluss als Diplom-Soziologe. 1996 bis 2001 Kaufmännischer Leiter und 2001 bis 2005 Geschäftsführer eines Maschinenbauunternehmens. 1986 Eintritt in die Junge Union; 1990 bis 1997 Kreisvorsitzender der Jungen Union; seit 1990 Mitglied der CSU; 1999 bis 2011 Ortsvorsitzender der CSU; seit 2009 Kreisvorsitzender der CSU Weilheim-Schongau; Februar 2009 bis Dezember 2013 Generalsekretär der CSU. 1996 bis 2011 Marktgemeinderat in Peißenberg; 1996 bis 2018 Kreisrat in Weilheim-Schongau. Mitglied des Bundestages seit Oktober 2002; 2005 bis 2008 wirtschaftspolitischer Sprecher der CSU-Landesgruppe; November 2008 bis Februar 2009 Vorsitzender der Arbeitsgruppe Bildung und Forschung der CDU/CSU-Bundestagsfraktion; 2013 bis 2017 Bundesminister für Verkehr und digitale Infrastruktur; seit September 2017 Vorsitzender der CSU-Landesgruppe und stellvertretender Vorsitzender der CDU/CSU-Fraktion im Deutschen Bundestag.",
+  "dropped": []
+ },
+ {
+  "id": "11005074",
+  "order": 8,
+  "name": "Dr. Robert Habeck",
+  "on_the_day": "Bundesminister für Wirtschaft und Klimaschutz",
+  "fraktion_protocol": null,
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Flensburg - Schleswig",
+   "land": "SH"
+  },
+  "fraktion_stammdaten": "Fraktion BÜNDNIS 90/DIE GRÜNEN",
+  "wahlperioden_bis_20": [
+   20
+  ],
+  "bio_de": "Dr. Robert Habeck, geboren 1969 in Lübeck. Beruf: Schriftsteller. Am 27. Februar 2022: Bundesminister für Wirtschaft und Klimaschutz. Fraktion BÜNDNIS 90/DIE GRÜNEN. Mitglied des Bundestages seit 2021. Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Flensburg - Schleswig (SH).",
+  "dropped": []
+ },
+ {
+  "id": "11004695",
+  "order": 9,
+  "name": "Tino Chrupalla",
+  "on_the_day": "Mitglied des Bundestages, AfD",
+  "fraktion_protocol": "AfD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Görlitz",
+   "land": "SN"
+  },
+  "fraktion_stammdaten": "Fraktion Alternative für Deutschland",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Tino Chrupalla, geboren 1975 in Weißwasser. Beruf: Maler- und Lackierermeister. Am 27. Februar 2022: Mitglied des Bundestages, AfD. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Görlitz (SN). Funktionen am 27. Februar 2022: Vorsitzender, Fraktion Alternative für Deutschland (seit 26.10.2021). Werdegang: 1991 Mittlere Reife; 1991 bis 1994 Berufsausbildung zum Maler und Lackierer; 2000 bis 2003 Meisterschule Handwerkskammer Dresden, Abschluss Maler- und Lackierermeister. 2015 Eintritt in die AfD; Februar 2017 bis Oktober 2021 Kreisvorsitzender Kreisverband Görlitz. Seit November 2019 Bundessprecher der AfD; seit September 2021 Vorsitzender der AfD-Fraktion im Deutschen Bundestag, zuvor stellvertretender Vorsitzender der AfD-Fraktion im Deutschen Bundestag; 2017 und 2021 Direktmandat für den Wahlkreis 157 (Görlitz); Mitglied im AfD-Mittelstandsforum Sachsen; Mitglied des Politischen Beirat Oberlausitz im „Bundesverband mittelständische Wirtschaft, Unternehmerverband Deutschland e. V.“.",
+  "dropped": []
+ },
+ {
+  "id": "11004705",
+  "order": 10,
+  "name": "Christian Dürr",
+  "on_the_day": "Mitglied des Bundestages, FDP",
+  "fraktion_protocol": "FDP",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Delmenhorst - Wesermarsch - Oldenburg-Land",
+   "land": "NI"
+  },
+  "fraktion_stammdaten": "Fraktion der Freien Demokratischen Partei",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Christian Dürr, geboren 1977 in Delmenhorst. Beruf: Dipl.-Ökonom. Am 27. Februar 2022: Mitglied des Bundestages, FDP. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Delmenhorst - Wesermarsch - Oldenburg-Land (NI). Funktionen am 27. Februar 2022: Vorsitzender, Fraktion der Freien Demokratischen Partei (seit 08.12.2021).",
+  "dropped": []
+ },
+ {
+  "id": "11004267",
+  "order": 11,
+  "name": "Saskia Esken",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Calw",
+   "land": "BW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Saskia Esken, geboren 1961 in Stuttgart. Beruf: staatl. geprüfte Informatikerin. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2013 (Wahlperioden 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Calw (BW). Werdegang: 1980 Abitur am Johannes-Kepler-Gymnasium Weil der Stadt; verschiedene ungelernte Tätigkeiten; 1991 Abschluss der dualen Ausbildung zur staatlich geprüften Informatikerin, mehrere Jahre in der Softwareentwicklung tätig. Bis 2014 stellvertretende Vorsitzende des Landeselternbeirats Baden-Württemberg; Gründungsmitglied im „Calwer Bündnis gegen Rechts“; Gründungsmitglied der Bürgerinitiative Tälesbach; Mitglied beim BUND, bei Greenpeace und den Naturfreunden, in der Gewerkschaft Verdi, der IG Metall und campact, beim Frauenhausverein Calw, beim Frauennetzwerk Freudenstadt und bei vielen anderen Vereinen. Seit 1990 Mitglied der SPD; 2007 bis 2014 Mitglied des Gemeinderats von Bad Liebenzell; 2009 bis 2020 Kreisrätin und Mitglied im Landesvorstand der sozialdemokratischen Gemeinschaft für Kommunalpolitik (SGK); 2010 bis 2020 Vorsitzende des Kreisverbands Calw. Mitglied des Bundestages seit 2013.",
+  "dropped": [
+   "Von Dezember 2019 bis Juni 2025 Parteivorsitzende der SPD.",
+   "Seit Mai 2025 Vorsitzende des Bundestagsausschusses für Bildung, Familie, Senioren, Frauen und Jugend."
+  ]
+ },
+ {
+  "id": "11003582",
+  "order": 12,
+  "name": "Patricia Lips",
+  "on_the_day": "Mitglied des Bundestages, CDU/CSU",
+  "fraktion_protocol": "CDU/CSU",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Odenwald",
+   "land": "HE"
+  },
+  "fraktion_stammdaten": "Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union",
+  "wahlperioden_bis_20": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Patricia Lips, geboren 1963 in Mailand. Beruf: Handelsfachwirtin. Am 27. Februar 2022: Mitglied des Bundestages, CDU/CSU. Mitglied des Bundestages seit 2002 (Wahlperioden 15, 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Odenwald (HE). Funktionen am 27. Februar 2022: Stellvertretende Vorsitzende, Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union (seit 13.12.2021). Werdegang: 1983 Abitur in Darmstadt. Ausbildung zur Handelsfachwirtin. 1984 bis 2000 Angestellte in einem Großhandelsunternehmen, 2000 bis 2002 Mitglied der Geschäftsleitung eines mittelständischen Handelsbetriebes. 1993 Eintritt in die CDU; 1993 bis 2017 Kommunalpolitische Tätigkeit in verschiedenen Funktionen in Rödermark, seit 2011 stellvertretende Kreisvorsitzende der CDU Offenbach-Land. Seit 2003 Vorsitzende der Mittelstands- und Wirtschaftsunion der CDU im Kreis Offenbach-Land, 2013 bis 2021 stellvertretende Bundesvorsitzende der Mittelstands- und Wirtschaftsunion der CDU/CSU. 2011 bis 2021 Mitglied im Verwaltungsrat Sparkasse Dieburg; 2013 bis 2021 stellvertretende Bundesvorsitzende der Mittelstands- und Wirtschaftsunion (MIT) der CDU/CSU sowie seit 2003 Vorsitzende der MIT im Kreis Offenbach-Land. ehrenamtlich aktiv in zahlreichen Vereinen und Verbänden in der Region. Seit 2002 Mitglied des Deutschen Bundestages; Mitglied im Parlamentskreis Mittelstand der CDU/CSU-Fraktion; seit Dezember 2021 stellvertretende Vorsitzende der CDU/CSU-Bundestagsfraktion.",
+  "dropped": [
+   "Seit 2024 stellvertretende Landesvorsitzende der CDU Hessen;",
+   "2018 bis 2022 Senatorin der Leibniz-Gemeinschaft;"
+  ]
+ },
+ {
+  "id": "11003764",
+  "order": 13,
+  "name": "Britta Haßelmann",
+  "on_the_day": "Mitglied des Bundestages, BÜNDNIS 90/DIE GRÜNEN",
+  "fraktion_protocol": "BÜNDNIS 90/DIE GRÜNEN",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Bielefeld - Gütersloh II",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion BÜNDNIS 90/DIE GRÜNEN",
+  "wahlperioden_bis_20": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Britta Haßelmann, geboren 1961 in Straelen. Beruf: Sozialarbeiterin. Am 27. Februar 2022: Mitglied des Bundestages, BÜNDNIS 90/DIE GRÜNEN. Mitglied des Bundestages seit 2005 (Wahlperioden 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Bielefeld - Gütersloh II (NW). Funktionen am 27. Februar 2022: Vorsitzende, Fraktion BÜNDNIS 90/DIE GRÜNEN (seit 07.12.2021). Werdegang: Abitur; Diplom Sozialarbeiterin. Seit 1989 für die Grünen aktiv, seit 1994 Mitglied der Partei. 2000 bis 2006 Landesvorsitzende Bündnis 90/ Die Grünen in Nordrhein-Westfalen; seit 2005 Mitglied im Deutschen Bundestag. Funktionen und Mitgliedschaften: Vorstand Unicef Deutschland e.V., ehrenamtlich; Verein Bielefelder Selbsthilfe e.V., ehrenamtlich; Bundesnetzwerk Bürgerschaftliches Engagement, ehrenamtlich; Förderverein Nationalpark Senne, ehrenamtlich; Alpenverein, ehrenamtlich; DSC Arminia Bielefeld, ehrenamtlich; Förderkreis Bunker Ulmenwall e. V., ehrenamtlich.",
+  "dropped": []
+ },
+ {
+  "id": "11004692",
+  "order": 14,
+  "name": "Petr Bystron",
+  "on_the_day": "Mitglied des Bundestages, AfD",
+  "fraktion_protocol": "AfD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "München-Nord",
+   "land": "BY"
+  },
+  "fraktion_stammdaten": "Fraktion Alternative für Deutschland",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Petr Bystron, geboren 1972 in Olmütz. Beruf: Diplom-Politologe. Am 27. Februar 2022: Mitglied des Bundestages, AfD. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis München-Nord (BY).",
+  "dropped": []
+ },
+ {
+  "id": "999990082",
+  "order": 15,
+  "name": "Dr. Dietmar Woidke",
+  "on_the_day": "Ministerpräsident (Brandenburg)",
+  "fraktion_protocol": null,
+  "source": "protocol only",
+  "bio_de": "Dr. Dietmar Woidke, Ministerpräsident (Brandenburg).",
+  "dropped": []
+ },
+ {
+  "id": "11004182",
+  "order": 16,
+  "name": "Dr. Johann David Wadephul",
+  "on_the_day": "Mitglied des Bundestages, CDU/CSU",
+  "fraktion_protocol": "CDU/CSU",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Rendsburg-Eckernförde",
+   "land": "SH"
+  },
+  "fraktion_stammdaten": "Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union",
+  "wahlperioden_bis_20": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Dr. Johann David Wadephul, geboren 1963 in Husum. Beruf: Rechtsanwalt. Am 27. Februar 2022: Mitglied des Bundestages, CDU/CSU. Mitglied des Bundestages seit 2009 (Wahlperioden 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Rendsburg-Eckernförde (SH). Funktionen am 27. Februar 2022: Stellvertretender Vorsitzender, Fraktion der Christlich Demokratischen Union/Christlich - Sozialen Union (seit 13.12.2021). Werdegang: 1981 Abitur an der Meldorfer Gelehrtenschule; 1982 bis 1986 Zeitsoldat der Bundeswehr (Oberstleutnant d. R.); 1986 bis 1991 Studium der Rechtswissenschaften an der Christian-Albrechts-Universität zu Kiel, 1991 Erste Juristische Staatsprüfung; 1995 Zweite Juristische Staatsprüfung; 1996 Promotion zum Dr. jur.; seit 2001 selbstständiger Rechtsanwalt; seit 2009 Fachanwalt für Medizin- und Sozialrecht. 1982 Eintritt in die CDU und in die Junge Union; 1992 bis 1996 Landesvorsitzender der Jungen Union Schleswig-Holstein; 1997 bis 2000 Generalsekretär der CDU Schleswig-Holstein; 2000 bis 2002 Landesvorsitzender der CDU Schleswig-Holstein; 2005 bis 2009 Vorsitzender der CDU-Landtagsfraktion; seit Januar 2006 Kreisvorsitzender der CDU Rendsburg-Eckernförde; November 2010 bis November 2020 Mitglied im Bundesvorstand der CDU Deutschlands; im Schleswig-Holsteinischen Landtag (Mitglied von 2000 bis 2009). Im Deutschen Bundestag (20. Wahlperiode): stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion für den Bereich Auswärtiges, Verteidigung, Interparlamentarische Konferenz für die Gemeinsame Außen- und Sicherheitspolitik (GASP) und die Gemeinsame Sicherheits- und Verteidigungspolitik (GSVP), Europarat; stellvertretendes Mitglied im Auswärtigen Ausschuss; stellvertretendes Mitglied im Verteidigungsausschuss; stellvertretendes Mitglied im Ausschuss für die Angelegenheiten der Europäischen Union; Vorsitzender der CDU-Landesgruppe Schleswig-Holstein. Leiter der deutschen Delegation in der Parlamentarischen Versammlung der NATO ( North Atlantic Treaty Organization ); Vorsitzender der Deutsch-Südkaukasischen Parlamentariergruppe. Ehrenamt: Liquidator des Petersburger Dialogs e.V.; Vorsitzender des Beschwerdeausschusses der Vertragsärzte und Krankenkassen in Schleswig-Holstein. Mitgliedschaften: Deutsch-Japanisches-Forum; Deutsche Gesellschaft für Auswärtige Politik e. V.; Verband der Reservisten der Deutschen Bundeswehr; Deutscher Anwaltsverein; Mitglied der Europa-Union Deutschland e. V., Ortsverband Altenholz; Deutsches Rotes Kreuz, Ortsverband Molfsee; Atlantikbrücke e.V.; Deutsche Atlantische Gesellschaft.",
+  "dropped": []
+ },
+ {
+  "id": "11004807",
+  "order": 17,
+  "name": "Rüdiger Lucassen",
+  "on_the_day": "Mitglied des Bundestages, AfD",
+  "fraktion_protocol": "AfD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Euskirchen - Rhein-Erft-Kreis II",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion Alternative für Deutschland",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Rüdiger Lucassen, geboren 1951 in Dollerupholz. Beruf: Mitglied des Deutschen Bundestag. Am 27. Februar 2022: Mitglied des Bundestages, AfD. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Euskirchen - Rhein-Erft-Kreis II (NW). Werdegang: Abitur in Büsum, Schleswig-Holstein; Studium der Wirtschaftswissenschaften an der Helmut-Schmidt-Universität, Hamburg; 34 Jahre Bundeswehr/Heer, Hubschrauberpilot, Referent bei der NATO und im Bundesministerium der Verteidigung, Oberst im Generalstab; 11 Jahre Geschäftsführer der pro-ades GmbH in Bonn; seit 2017: Abgeordneter im Deutschen Bundestag des Wahlkreises Euskirchen - Rhein-Erft-Kreis II, verteidigungspolitischer Sprecher der AfD-Bundestagsfraktion; 2019 bis 2021 Landessprecher der Alternative für Deutschland Nordrhein-Westfalen.",
+  "dropped": [
+   "Parteieintritt AfD im April 2016, 2019 bis 2022 Landessprecher der AfD Nordrhein-Westfalen, Mitglied Landesfachausschuss NRW „Außen- und Sicherheitspolitik“;"
+  ]
+ },
+ {
+  "id": "11004296",
+  "order": 18,
+  "name": "Gabriela Heinrich",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Nürnberg-Nord",
+   "land": "BY"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Gabriela Heinrich, geboren 1963 in Berlin. Beruf: Redakteurin. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2013 (Wahlperioden 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Nürnberg-Nord (BY). Funktionen am 27. Februar 2022: Stellvertretende Vorsitzende, Fraktion der Sozialdemokratischen Partei Deutschlands (seit 09.12.2021). Werdegang: Abitur; Studium an der FU und an der TU Berlin der Slawistik, Allgemeinen und Vergleichenden Literaturwissenschaft und Medienberatung. Abschluss als Diplom-Medienberaterin. 1991 Eintritt in die SPD; bis 2013 Redakteurin bei einem großen Nürnberger Software-Unternehmen; 2002 bis 2013 Stadträtin in Nürnberg, Bäderbeauftragte und Sprecherin für Integration. Seit 2013 Mitglied des Deutschen Bundestages; 2016 bis 2017 stellvertretende Sprecherin der Arbeitsgruppe wirtschaftliche Zusammenarbeit und Entwicklung der SPD-Bundestagsfraktion; 2014 bis 2019 stellvertretende Sprecherin der Arbeitsgruppe Menschenrechte und humanitäre Hilfe der SPD-Bundestagsfraktion; 2015 bis 2019 Mitglied der Parlamentarischen Versammlung des Europarates; 2017 bis 2019 Generalberichterstatterin für die Bekämpfung von Rassismus und Intoleranz (Ausschuss für Gleichstellung und Nichtdiskriminierung); 2018 bis 2019 Mitglied des Ausschusses für Inneres und Heimat; Mitglied bei ver.di und der Europa-Union Deutschland.",
+  "dropped": [
+   "2019 bis 2025 stellvertretende Vorsitzende der SPD-Bundestagsfraktion, verantwortlich für die Bereiche Außen-, Verteidigungs-, Entwicklungs- und Menschenrechtspolitik;",
+   "seit 2025 Sprecherin der SPD-Bundestagsfraktion für Menschenrechte und humanitäre Hilfe;",
+   "seit 2025 Mitglied der Parlamentarischen Versammlung des Europarates.",
+   "1998 bis 2022 Ehrenamtliche Vorsitzende von pro familia Nürnberg e.V.;",
+   "2022 bis 2025 Sprecherin des Parlamentarischen Beirats für Bevölkerung und Entwicklung der Deutschen Stiftung Weltbevölkerung;",
+   "seit 2025 stellvertretende Sprecherin des Parlamentarischen Beirats für Bevölkerung und Entwicklung der Deutschen Stiftung Weltbevölkerung;"
+  ]
+ },
+ {
+  "id": "11004444",
+  "order": 19,
+  "name": "Dirk Wiese",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Hochsauerlandkreis",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Dirk Wiese, geboren 1983 in Paderborn. Beruf: Jurist. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2013 (Wahlperioden 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Hochsauerlandkreis (NW). Funktionen am 27. Februar 2022: Stellvertretender Vorsitzender, Fraktion der Sozialdemokratischen Partei Deutschlands (seit 09.12.2021). Werdegang: Abitur 2003 in Brilon, Studium der Rechtswissenschaften mit 1. (2008) und 2. Staatsexamen (2010) in Marburg und Münster. Wissenschaftlicher Mitarbeiter und Büroleiter von Franz Müntefering. Mitglied der SPD seit 2003. Mitglied des Deutschen Bundestages seit 2013. Mitglied in einer Vielzahl von Vereinen und Verbänden, u.a.: SGK (Sozialdemokratische Gemeinschaft für Kommunalpolitik), St. Hubertus Schützenbruderschaft 1417 Brilon, Bürgerbusverein Brilon e.V., Briloner Bürgerhilfe e.V., AWO, IGMetall, St. Hubertus Schützenbruderschaft Nehden 1858 e.V, Deutsche-Parlamentarische-Gesellschaft (DPG), BVB-Fan-Club Briloner Borussen 05 e.V., Sauerländer Heimatbund, SV 20 Brilon, Bundestags-Borussen, Freundes- und Förderverein des Josefsheims Bigge, Förderverein Kloster Bredelar e.V., Städtepartnerschaften – Partnerschaftsvereinigung für internationale Beziehungen, Briloner Heimatbund – Semper Idem e.V., SoVD – Sozialverband Deutschland e.V., Kunterbunt e.V., Förderverein Frauenzentrum Frauenzimmer Meschede e.V., Verein zur Unterstützung des THW OV Brilon e.V., Verein zur Förderung der Tierhaltung im HSK e.V., SBG-Westfalen e.V., Fördermitgliedschaft Caritasverband Arnsberg-Sundern e.V., Volksbund Deutsche Kriegsgräberfürsorge, Förderverein Krankenhaus Maria-Hilf Brilon e.V., Sauerländer Botschaft e.V., Brilon-Wald aktiv e.V., Mutterkuhhalter NRW e.V.. Mitglied im Kuratorium des Sozialwerk St. Georg Unternehmensverband Westfalen-Süd, Beisitzer im Vorstand des Freundes- und Förderverein des Josefsheims Bigge, Kuratoriumsmitglied Indo-German Young Leaders Forum, Mitglied des Kuratoriums der Stiftung Denkmal für die ermordeten Juden Europas, Mitglied im Politischen Beirat des Wirtschaftsforums der SPD e.V., Mitglied des wissenschaftlichen Beirats der Karl-Schiller-Stiftung e.V., Mitglied im Stiftungsrat der Stiftung Lebendige Stadt, Mitglied im Parlamentskreis Schützenwesen, Mitglied im Parlamentskreis Braukultur.",
+  "dropped": []
+ },
+ {
+  "id": "11004764",
+  "order": 20,
+  "name": "Johannes Huber",
+  "on_the_day": "Mitglied des Bundestages, Fraktionslos",
+  "fraktion_protocol": "Fraktionslos",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Freising",
+   "land": "BY"
+  },
+  "fraktion_stammdaten": "Fraktionslos",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Johannes Huber, geboren 1987 in Moosburg a. d. Isar. Beruf: Finanzbuchhalter, Finanzcontroller. Am 27. Februar 2022: Mitglied des Bundestages, Fraktionslos. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Freising (BY).",
+  "dropped": []
+ },
+ {
+  "id": "11005000",
+  "order": 21,
+  "name": "Sanae Abdi",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Köln I",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   20
+  ],
+  "bio_de": "Sanae Abdi, geboren 1986 in Tetouan. Beruf: Vertragsmanagerin, Finanzmanagerin. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2021. Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Köln I (NW). Werdegang: 2005 Abitur an der Städtischen Adolf-Reichwein-Gesamtschule in Lüdenscheid. Anschließendes Jurastudium in Marburg, Bonn und Köln. Seit 2008 Mitglied der Sozialdemokratischen Partei Deutschlands (SPD). 2013 bis 2018 wissenschaftliche Mitarbeiterin in Kölner Wirtschaftskanzlei und freiberufliche Tätigkeit für Kölner Strafrechtskanzlei.; seit 2018 Projektmanagerin mit Schwerpunkt Controlling bei der Deutschen Gesellschaft für internationale Zusammenarbeit (GIZ). Seit 2021 Mitglied des Deutschen Bundestages; Mitglied im Auschuss Wohnen, Stadtentwicklung, Bauwesen und Kommunen, stellv.Mitglied im Parlamentarischen Ausschuss für nachhaltige Entwicklung; Mitgliedschaften: ver.di; Forum Demokratische Linke (DL21); Parlamentarische Linke in der SPD- Bundestagsfraktion; Deutsch-Parlamentarische Gesellschaft e.V.; Friedrich-Ebert Stiftung e.V.",
+  "dropped": [
+   "2021 bis 2025 Obfrau des Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung und Entwicklungspolitische Sprecherin der SPD Bundestagsfraktion, stellv.",
+   "2021 bis 2025 Unterausschuss Internationale Klima- und Energiepolitik;",
+   "2021 bis 2023 Ausschuss Klima und Energie;",
+   "seit 2023 stellvertretende Vorsitzende der NRWSPD."
+  ]
+ },
+ {
+  "id": "11003809",
+  "order": 22,
+  "name": "Dr. Matthias Miersch",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Hannover-Land II",
+   "land": "NI"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Dr. Matthias Miersch, geboren 1968 in Hannover. Beruf: Rechtsanwalt. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2005 (Wahlperioden 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Hannover-Land II (NI). Funktionen am 27. Februar 2022: Stellvertretender Vorsitzender, Fraktion der Sozialdemokratischen Partei Deutschlands (seit 09.12.2021). Werdegang: Kooperative Gesamtschule/Albert-Einstein-Schule Laatzen, 1988 Abitur; 1988 bis 1996 Ersatzdienst im Rettungsdienst und Katastrophenschutz der Johanniter; 1993 erstes juristisches Staatsexamen Universität Hannover; 1996 Ergänzungsstudium an der Verwaltungshochschule in Speyer; 1997 zweites juristisches Staatsexamen. Seit Juli 1997 Zulassung als Rechtsanwalt; 1999 Promotion Universität Hannover in Verfassungsrecht und Rechtsgeschichte; seit 2000 Fachanwalt für Strafrecht, Referent und Sachverständiger in Agrarausschüssen des Europäischen Parlaments und stellvertretendes Mitglied im Deutschen Bundestag; 2000 bis 2010 Partner in der Rechtsanwaltskanzlei Rischmüller - Pörtner und Kollegen; seit 2010 Partnerschaft mit Bernzen Sonntag Rechtsanwälte. 1983 bis 1993 ehrenamtlich tätig im CVJM und in der Thomasgemeinde Laatzen; 1985 bis 1995 Fußballschiedsrichter im Kreis und Bezirk Hannover; 2010 bis 2019 Kuratoriumsmitglied der Deutschen Bundesstiftung Umwelt (DBU); seit September 2016 Mitglied der Kammer für nachhaltige Entwicklung der Evangelischen Kirche in Deutschland; Mitglied beim NABU, AWO, CVJM und im Beirat der Deutschen Umweltstiftung (ehrenamtlich). Seit 1990 Mitglied der SPD; 1991 bis 2018 Mitglied im Rat der Stadt Laatzen; 1995 bis 2005 Vorsitzender der SPD-Ratsfraktion der Stadt Laatzen; 2000 bis 2005 stellvertretender Vorsitzender des SPD-Unterbezirks Hannover-Land; 2005 bis 2009 stellvertretender Vorsitzender der SPD in der Region Hannover; Juni 2008 bis April 2018 Mitglied im Präsidium der SPD Niedersachsen; 2009 bis 2019 Vorsitzender des SPD-Unterbezirks Region Hannover; seit 2013 Mitglied im Parteivorstand der SPD; seit Juni 2019 Vorsitzender des SPD-Bezirks Hannover. Seit 2005 Mitglied des Deutschen Bundestages; 2005 bis 2009 Sprecher der SPD-Fraktion für nachhaltige Entwicklung; 2009 bis 2017 umweltpolitischer Sprecher der SPD-Bundestagsfraktion; 2017 bis 2021 stellvertretender Vorsitzender der SPD-Bundestagsfraktion für die Bereiche Umwelt, Naturschutz und nukleare Sicherheit, Energie, Ernährung und Landwirtschaft sowie Tourismus;",
+  "dropped": [
+   "2015 bis 2024 Sprecher der Parlamentarischen Linken (PL) in der SPD-Bundestagsfraktion;",
+   "2021-2024 stellvertretender Vorsitzender der SPD-Bundestagsfraktion für Umwelt, Klimaschutz, Energie, Landwirtschaft und Verbraucherschutz;",
+   "seit 2024 kommissarischer Generalsekretär der SPD."
+  ]
+ },
+ {
+  "id": "11004876",
+  "order": 23,
+  "name": "Dr. Nils Schmid",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Nürtingen",
+   "land": "BW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   19,
+   20
+  ],
+  "bio_de": "Dr. Nils Schmid, geboren 1973 in Trier. Beruf: Jurist, Minister a. D.. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2017 (Wahlperioden 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Nürtingen (BW). Werdegang: 1993 Abitur in Filderstadt; 1994 bis 1999 Studium der Rechtswissenschaften an der Universität Tübingen; 2006 Promotion. 2001 bis 2011 selbstständiger Rechtsanwalt; 2011 bis 2016 stellvertretender Ministerpräsident des Landes Baden-Württemberg und Minister für Finanzen und Wirtschaft. 1991 Eintritt in die SPD, 1993 bis 1997 Juso-Kreisvorsitz; 1996 bis 1998 Mitglied des Juso-Landesvorstands; 1993 bis 2011 und seit 2017 Mitglied SPD-Kreisvorstand; November 2009 bis Oktober 2016 Landesvorsitz der SPD Baden-Württemberg. Mitglied des Landtages Baden-Württemberg 1997 bis 2017. Mitgliedschaften u. a.: Vorstandsvorsitzender der Werner-Weinmann-Stiftung; Vorsitzender Kuratorium der Kunststiftung Baden-Württemberg gGmbH und Kuratorium des Deutsch-Türkischen Forums Stuttgart e. V.; Vorstand Deutsch-Französisches Institut; Präsidium Deutsche Gesellschaft für Auswärtige Politik e. V.; Stiftungsrat Stiftung Wissenschaft und Politik; Politischer Beirat Wirtschaftsforum der SPD e. V.; Mitgl. Stiftungsrat Stiftung Zentrum für Osteuropa- und internationale Studien (ZOiS); Institut für Auslandsbeziehungen und Atlantik-Brücke e. V.; Beirat des Konsortiums der Türkisch-Deutschen Universität e. V. (K-TDU), Istanbul; Deutsch-Türkische Gesellschaft e. V. Seit Oktober 2017 Mitglied des Bundestages; seit 2018 Außenpolitischer Sprecher der SPD-Fraktion; seit 2019 Mitglied und seit 2021 Co-Vorsitzender des Vorstandes Deutsch-Französische Parlamentarische Versammlung; seit 2020 Mitglied Vorstand Deutsch-Französischen Parlamentarische Versammlung.",
+  "dropped": []
+ },
+ {
+  "id": "11004226",
+  "order": 24,
+  "name": "Wolfgang Hellmich",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Landesliste",
+   "wahlkreis": "Soest",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Wolfgang Hellmich, geboren 1958 in Welver-Meyerich. Beruf: Geschäftsführer. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2012 (Wahlperioden 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Landesliste, Wahlkreis Soest (NW).",
+  "dropped": []
+ },
+ {
+  "id": "11003846",
+  "order": 25,
+  "name": "Frank Schwabe",
+  "on_the_day": "Mitglied des Bundestages, SPD",
+  "fraktion_protocol": "SPD",
+  "source": "MdB-Stammdaten (bundestag.de/services/opendata), cut at 27.02.2022",
+  "mandate": {
+   "art": "Direktwahl",
+   "wahlkreis": "Recklinghausen I",
+   "land": "NW"
+  },
+  "fraktion_stammdaten": "Fraktion der Sozialdemokratischen Partei Deutschlands",
+  "wahlperioden_bis_20": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "bio_de": "Frank Schwabe, geboren 1970 in Waltrop. Am 27. Februar 2022: Mitglied des Bundestages, SPD. Mitglied des Bundestages seit 2005 (Wahlperioden 16, 17, 18, 19, 20). Mandat in der 20. Wahlperiode: Direktwahl, Wahlkreis Recklinghausen I (NW). Werdegang: Besuch der Marktschule in Ickern; 1990 Abitur am Ernst-Barlach-Gymnasium; 1990 bis 1991 Wehrdienst in Pinneberg, Delmenhorst und Goch; anschließend Studium der Volkswirtschaftslehre in Osnabrück und der Landespflege, Geschichte, Politikwissenschaft und Soziologie in Essen; Tätigkeiten als Mitarbeiter bei einem Bundestags- und einer Europaabgeordneten; Gästeführer an verschiedenen industriekulturellen Orten im Ruhrgebiet. Mitglied beim BUND, der IG BCE, der AWO, dem Deutsch-Österreichischen Knappenverein und bei Schalke 04, u.a. 2001 bis 2005 ehrenamtlicher Richter am Verwaltungsgericht Gelsenkirchen. Vors. des Deutsch-Griechisch-Türkischen Städtepartnerschaftsvereins; 1991 Eintritt in die SPD, seit 1992 Mitglied im Ortsvereinsvorstand Ickern, Mitgliedschaft im Stadtverbandsvorstand, Unterbezirksvorstand und Bezirksvorstand der Jusos; 1994 bis 2004 Sachkundiger Bürger in Ausschüssen des Stadtrats Castrop-Rauxel; 2000 bis 2011 Mitglied im Bundesparteirat der SPD, danach Mitglied im Parteikonvent der SPD; 2002 bis 2010 Vorsitzender des Stadtverbandes Castrop-Rauxel und Mitglied im Regionalvorstand Westliches Westfalen; 2004 bis 2013 Mitglied im Rat der Stadt Castrop-Rauxel; 2004 bis 2005 Mitglied im Kreistag Recklinghausen; seit 2010 Vorsitzender des SPD-Kreisverbands Recklinghausen. seit 2005 Mitglied des Bundestages;",
+  "dropped": [
+   "2014 bis 2025 Mitglied im Kuratorium des Deutschen Instituts für Menschenrechte (DIMR).",
+   "2014 bis 2025 Sprecher für Menschenrechte und humanitäre Hilfe der SPD-Bundestagsfraktion;",
+   "2014 bis 2022 stellvertretender Leiter der Deutschen Delegation des Europarates, seit 2018 Vorsitzender der Fraktion der Sozialisten, Demokraten und Grünen in der Parlamentarischen Versammlung des Europarates;",
+   "2022 bis 2025 Leiter der Deutschen Delegation in der Parlamentarischen Versammlung des Europarates;",
+   "2022 bis 2025 Beauftragter der Bundesregierung für weltweite Religions- und Weltanschauungsfreiheit;",
+   "seit 2025 Parlamentarischer Staatssekretär im Bundesministerium für Justiz und Verbraucherschutz."
+  ]
+ }
+]
